@@ -194,7 +194,5 @@ Urutan simpul (derajat terbesar -> terkecil):
 ```
 
 ## 9. Penyusun
-
-- [Nama anggota 1] ([NIM])
-- [Nama anggota 2] ([NIM])
-- Mata kuliah Matematika Diskrit, Program Studi [nama prodi], [nama universitas], 2026
+Felicia Tiara Rosyadah
+Mata kuliah Matematika Diskrit, Program Studi Sistem Informasi, Universitas Jambi, 2026
