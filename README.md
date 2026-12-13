@@ -100,7 +100,7 @@ Pendekatan yang sama dapat dipakai untuk jadwal ujian, rapat, atau turnamen lain
 Kebutuhan: Python 3.8 atau lebih baru. Tidak memerlukan pustaka tambahan.
 
 ```bash
-git clone [https://github.com/arrsya27-a11y/Penjadwalan-Pertandingan-Futsal-Pewarnaan-Graf.git](https://github.com/arrsya27-a11y/Penjadwalan-Pertandingan-Futsal-Pewarnaan-Graf.git)
+git clone https://github.com/arrsya27-a11y/Penjadwalan-Pertandingan-Futsal-Pewarnaan-Graf.git
 cd Penjadwalan-Pertandingan-Futsal-Pewarnaan-Graf
 python penjadwalan_futsal.py
 ```
