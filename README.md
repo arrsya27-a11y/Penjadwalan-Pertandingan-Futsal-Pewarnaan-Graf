@@ -1,5 +1,9 @@
 # Penjadwalan Turnamen Futsal dengan Pewarnaan Graf (Algoritma Welsh-Powell)
 
+### Tautan Cepat Proyek
+- **Kode Program Python:** [Lihat Kode Lengkap (`penjadwalan_futsal.py`)](./penjadwalan_futsal.py)
+- **Simulasi Web Interaktif:** [Buka Simulasi di Browser](https://arrsya27-a11y.github.io/Penjadwalan-Pertandingan-Futsal-Pewarnaan-Graf/)
+
 Proyek Mata Kuliah **Matematika Diskrit** - Kasus 1: penjadwalan turnamen futsal 6 tim.
 
 **Pertanyaan utama:** turnamen futsal diikuti 6 tim (A-F) dengan 8 pertandingan. Berapa hari minimal agar tidak ada tim yang bermain lebih dari satu kali dalam satu hari?
