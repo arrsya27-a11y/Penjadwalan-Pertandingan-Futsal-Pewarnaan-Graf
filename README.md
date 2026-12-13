@@ -194,5 +194,5 @@ Urutan simpul (derajat terbesar -> terkecil):
 ```
 
 ## 9. Penyusun
-Felicia Tiara Rosyadah
+Felicia Tiara Rosyadah | F1E126043
 Mata kuliah Matematika Diskrit, Program Studi Sistem Informasi, Universitas Jambi, 2026
